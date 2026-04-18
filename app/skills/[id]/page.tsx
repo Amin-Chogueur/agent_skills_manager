@@ -1,18 +1,23 @@
 import React from "react";
-import { skills } from "@/data/skills";
 import { SkillType } from "@/types/skill";
 import { ArrowLeft, Calendar, Tag, Info } from "lucide-react";
 import Link from "next/link";
+import { getSkill } from "@/lib/api/skills";
 
-interface PageProps {
+// export async function generateStaticParams() {
+//   return skills.map((skill) => ({
+//     id: skill.id,
+//   }));
+// }
+
+export default async function SkillDetailsPage({
+  params,
+}: {
   params: Promise<{ id: string }>;
-}
-
-export default async function SkillDetailsPage({ params }: PageProps) {
+}) {
   const { id } = await params;
-
+  const skill: SkillType | undefined = await getSkill(id);
   // Find the skill based on ID
-  const skill: SkillType | undefined = skills.find((s) => s.id === id);
 
   // Handle Skill Not Found
   if (!skill) {
@@ -20,7 +25,7 @@ export default async function SkillDetailsPage({ params }: PageProps) {
       <div className="min-h-screen  flex flex-col items-center justify-center text-white p-4">
         <h2 className="text-2xl font-bold mb-4">Skill not found</h2>
         <Link
-          href="/"
+          href="/skills"
           className="text-blue-500 hover:underline flex items-center gap-2"
         >
           <ArrowLeft size={18} /> Back to all skills
@@ -34,7 +39,7 @@ export default async function SkillDetailsPage({ params }: PageProps) {
       <div className="max-w-4xl  mx-auto">
         {/* Back Navigation */}
         <Link
-          href="/skils"
+          href="/skills"
           className="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-blue-400 transition-colors mb-8"
         >
           <ArrowLeft size={16} />
@@ -94,7 +99,7 @@ export default async function SkillDetailsPage({ params }: PageProps) {
           </div>
 
           {/* Decorative Bottom Bar */}
-          <div className="h-2 bg-gradient-to-r from-blue-600 via-blue-400 to-transparent"></div>
+          <div className="h-2 bg-linear-to-r from-blue-600 via-blue-400 to-transparent"></div>
         </div>
 
         {/* Action Button */}

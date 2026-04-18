@@ -1,0 +1,45 @@
+{
+  "skills": [
+    {
+      "id": "1",
+      "name": "Customer Communication",
+      "description": "Ability to communicate clearly with customers.",
+      "category": "Soft Skills",
+      "createdAt": "2026-03-17",
+      "updatedAt": "2026-03-17"
+    },
+    {
+      "id": "2",
+      "name": "Problem Solving",
+      "description": "Analyzing issues and providing solutions.",
+      "category": "Cognitive Skills",
+      "createdAt": "2026-02-27",
+      "updatedAt": "2026-02-27"
+    },
+    {
+      "id": "3",
+      "name": "CRM Tools",
+      "description": "Using CRM systems like Salesforce.",
+      "category": "Technical Skills",
+      "createdAt": "2026-01-15",
+      "updatedAt": "2026-03-10"
+    },
+    {
+      "name": "fd",
+      "description": "ffffffffffffffff",
+      "category": "ffffffff",
+      "createdAt": "2026-04-18T21:08:31.910Z",
+      "updatedAt": "2026-04-18T21:08:31.910Z",
+      "id": "4fnTlo4l0l0"
+    },
+    {
+      "name": "aaaaaaaaaaa",
+      "description": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "category": "qq",
+      "createdAt": "2026-04-18T21:12:44.135Z",
+      "updatedAt": "2026-04-18T21:12:44.135Z",
+      "id": "CnqasEwy1Zc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

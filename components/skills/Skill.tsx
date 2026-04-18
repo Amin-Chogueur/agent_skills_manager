@@ -5,7 +5,7 @@ import React from "react";
 export default function Skill({ skill }: { skill: SkillType }) {
   return (
     <Link
-      href={`/skils/${skill.id}`}
+      href={`/skills/${skill.id}`}
       className="flex flex-col bg-black border border-gray-800 rounded-xl p-5 hover:border-gray-700 transition-colors"
     >
       {/* Category Badge */}
@@ -19,7 +19,7 @@ export default function Skill({ skill }: { skill: SkillType }) {
       <h3 className="text-lg font-semibold text-gray-100 mb-2">{skill.name}</h3>
 
       {/* Description */}
-      <p className="text-sm text-gray-400 leading-relaxed mb-6 flex-grow">
+      <p className="text-sm text-gray-400 leading-relaxed mb-6 grow">
         {skill.description}
       </p>
 

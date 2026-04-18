@@ -1,5 +1,5 @@
 "use client";
-import React, { useState } from "react";
+import { useState } from "react";
 import {
   Briefcase,
   Menu,
@@ -8,6 +8,7 @@ import {
   UserPlus,
   PlusCircle,
   LayoutGrid,
+  Users,
 } from "lucide-react";
 import Link from "next/link";
 
@@ -19,7 +20,7 @@ export default function Header() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo Section */}
-          <div className="flex items-center gap-2 flex-shrink-0">
+          <div className="flex items-center gap-2 shrink-0">
             <div className="bg-blue-600 p-1.5 rounded-lg">
               <Briefcase size={20} className="text-white" />
             </div>
@@ -38,7 +39,7 @@ export default function Header() {
               Skills
             </Link>
             <Link
-              href="/newSkills"
+              href="/skills/new"
               className="flex items-center gap-2 text-gray-300 hover:text-blue-400 transition-colors text-sm font-medium"
             >
               <PlusCircle size={16} />
